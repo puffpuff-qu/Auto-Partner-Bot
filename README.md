@@ -13,6 +13,8 @@ Let Auto Partner Bot handle regular promotion while your team runs the community
 
 [Advertising categories](#advertise-in-your-size-range) &nbsp; / &nbsp; [Auto Ad](#put-your-promotion-on-a-schedule) &nbsp; / &nbsp; [Get started](#three-steps-to-your-first-ad) &nbsp; / &nbsp; [View Auto Partner Bot on Top.gg](https://top.gg/bot/1517257160273297562)
 
+[Bot Rules](RULES.md) &nbsp; / &nbsp; [Privacy Notice](PRIVACY_POLICY.md)
+
 </div>
 
 ---
@@ -27,20 +29,20 @@ Auto Partner Bot is a **Discord advertising and partnership bot** for free serve
 
 ## Advertise in your size range
 
-**A 50,000-member community shares an ad pool with servers between 10,001 and 100,000 members.** A 150,000-member community advertises in the 100,001 to 500,000 category.
+**A 50,000-member community shares an ad pool with other servers of 10,001 members or more.** Smaller communities have their own groups.
 
 Ads are shared only between eligible servers in the same category:
 
 | Example server size | Advertises with servers of |
 | :--- | :--- |
-| 200 members | 15 to 250 members |
-| 1,500 members | 251 to 3,000 members |
-| 7,500 members | 3,001 to 10,000 members |
-| **50,000 members** | **10,001 to 100,000 members** |
-| **150,000 members** | **100,001 to 500,000 members** |
-| **600,000 members** | **500,001+ members** |
+| 200 members | 10 to 500 members |
+| 1,500 members | 501 to 10,000 members |
+| 7,500 members | 501 to 10,000 members |
+| **50,000 members** | **10,001+ members** |
 
 Categories use the server's current member count when available. Delivery depends on eligible partner channels in your category.
+
+Each server receives up to **12 partner ads per UTC day**. Both voting and Premium follow that allowance. Automatic advertising retries after the next reset if every eligible recipient is full and your access remains active.
 
 ## Give people a reason to join
 
@@ -57,6 +59,9 @@ Pick an existing partnership channel or let the bot create one during setup. Opt
 | **Cooldown** | 6 hours | 4 hours | 4 hours |
 | **Access** | Free after setup | Keep votes active on both listing sites | Active Premium subscription |
 | **Auto Ad slots** | None needed | 1 server | 2 servers, plus your active vote slot |
+| **Delivery reports** | Latest attempt | 7-day history | 30-day history with daily totals |
+| **Controls** | Manual posting | Pause and resume | Pause, resume, and preferred advertising hours |
+| **Listing extras** | Standard listing | Standard listing | Community banner on paid slots |
 | **Start here** | `/advertise` | `/vote`, then `/auto advertise` | `/buy premium` |
 
 Vote on **Top.gg and Discord Bot List** to unlock one Auto Ad slot while both votes are active, for up to 12 hours. Renew both votes to keep using it. Premium adds two slots, so you can manage up to three servers when your vote slot is also active.
@@ -71,11 +76,13 @@ Run **`/buy premium`** to subscribe, or [ask us about Premium](https://discord.g
 
 ## Three steps to your first ad
 
-1. **[Add Auto Partner Bot](https://discord.com/oauth2/authorize?client_id=1517257160273297562&permissions=8&scope=bot%20applications.commands).** Your server needs at least 15 members.
+1. **[Add Auto Partner Bot](https://discord.com/oauth2/authorize?client_id=1517257160273297562&permissions=8&scope=bot%20applications.commands).** Your server needs at least 10 members.
 2. **Run `/setup`.** Choose your channel and server type, then add your description and tags. The bot creates the invite.
 3. **Run `/advertise`.** Your listing is sent to eligible partner channels in your size category. Enable Auto Ad when you want scheduled posting.
 
 The invite requests Administrator permission so the bot can configure and use its channels. [Talk to us](https://discord.gg/dmnw66HHmK) if you want help with setup.
+
+Before setup, voting, or advertising, read and accept the [Bot Rules](RULES.md) in the private prompt. Existing users need to accept too. The bot can enable **View Channel** and **Read Message History** for everyone in your configured ad channel.
 
 <details>
 <summary><strong>Commands at a glance</strong></summary>
@@ -87,6 +94,9 @@ The invite requests Administrator permission so the bot can configure and use it
 | `/advertise` | Post your server's ad when its cooldown ends |
 | `/auto advertise` | Choose and manage servers using your Auto Ad slots |
 | `/vote` | Open voting links and check your vote status |
+| `/campaign` | View delivery reports and manage campaign controls |
+| `/privacy rules` | Read and accept the bot rules |
+| `/privacy deletemydata` | Delete personal bot records and rules acceptance |
 | `/leaderboard` | Browse weekly votes, server rankings, and user rankings |
 | `/buy premium` | View Premium and purchase options |
 | `/help` | Open the command guide |
