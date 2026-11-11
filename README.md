@@ -58,8 +58,8 @@ Pick an existing partnership channel or let the bot create one during setup. Opt
 | **Cooldown** | 6 hours | 4 hours | 4 hours |
 | **Access** | Free after setup | Keep votes active on both listing sites | Active Premium subscription |
 | **Auto Ad slots** | None needed | 1 server | 2 servers, plus your active vote slot |
-| **Delivery reports** | Latest attempt | 7-day history | Current calendar month report |
-| **Controls** | Manual posting | Pause and resume | Pause/resume through Auto Ad; incoming limits and receiving hours |
+| **Delivery reports** | Latest attempt | Latest attempt | Current calendar month report |
+| **Controls** | Manual posting | Assign or remove your server | Incoming limits, source-server size preferences, and receiving hours |
 | **Listing extras** | Standard listing | Standard listing | Custom banners, including manual ads; Premium diamond badge |
 | **Start here** | `/advertise` | `/vote`, then `/auto advertise` | `/buy premium` |
 
