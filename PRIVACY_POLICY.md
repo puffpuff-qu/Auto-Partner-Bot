@@ -10,6 +10,7 @@ This notice explains the information Auto Partner Bot uses to run its advertisin
 - **Server listings:** server IDs, names, icons, member counts, invites, descriptions, tags, content labels, NSFW advertisement preferences, selected channels, and setup details.
 - **Advertising records:** placements, cooldowns, delivery reports, saved automatic advertising, schedules, banners, and reminder settings.
 - **Voting records:** verified votes, vote-perk expiry, and weekly contest scores. Listing sites send the information needed to identify and verify a vote.
+- **Giveaway records:** voluntary entries, delivery receipts that prevent repeated invitations, winner decisions, and awarded Premium time. Entry lists are removed after a giveaway finishes.
 - **Premium records:** subscription and entitlement status, purchase identifiers, access periods, and staff grants. Discord handles Store checkout.
 - **Support and moderation records:** support requests, removal feedback, server activity, restrictions, and staff logs.
 
@@ -34,6 +35,7 @@ Use `/privacy deletemydata` in Discord and confirm with **Delete My Data**. It r
 - Your tracked bot profile, command record, preferences, and rules acceptance.
 - Your saved automatic advertising, personal reminders, and Premium banner settings you configured.
 - Your voting records, weekly vote scores, personal advertising statistics, and delivery reports.
+- Your open giveaway entries and giveaway invitation history. Completed winner records and expired rewards are anonymized; an opaque duplicate-award key is retained to prevent a prize being claimed again. A draw already in progress may retain its snapshot until it finishes; active Premium reward records remain until expiry.
 - Your saved announcement-read records and incoming-ad preferences you configured.
 - Your historical payment-ticket records, stored Premium logs, and expired access records. Your contributions to other historical ticket transcripts are anonymized and their content is cleared.
 - Personal identifiers in saved server-removal feedback and installation records. Stored purchase records are anonymized while retaining entitlement-revocation protection.
