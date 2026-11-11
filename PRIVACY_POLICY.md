@@ -1,13 +1,13 @@
 # Auto Partner Bot Privacy Notice
 
-Last updated: October 6, 2026
+Last updated: November 11, 2026
 
 This notice explains the information Auto Partner Bot uses to run its advertising, voting, and Premium features.
 
 ## Information the bot stores
 
 - **Account details:** your Discord user ID, username, command activity, rules acceptance, and language preference.
-- **Server listings:** server IDs, names, icons, member counts, invites, descriptions, tags, content labels, selected channels, and setup details.
+- **Server listings:** server IDs, names, icons, member counts, invites, descriptions, tags, content labels, NSFW advertisement preferences, selected channels, and setup details.
 - **Advertising records:** placements, cooldowns, delivery reports, saved automatic advertising, schedules, banners, and reminder settings.
 - **Voting records:** verified votes, vote-perk expiry, and weekly contest scores. Listing sites send the information needed to identify and verify a vote.
 - **Premium records:** subscription and entitlement status, purchase identifiers, access periods, and staff grants. Discord handles Store checkout.
@@ -19,7 +19,7 @@ The bot uses these records to deliver ads, manage access, prevent duplicate vote
 
 Your server listing appears in partner channels. Leaderboards and contest announcements can display your Discord account or server information. Staff can access records used for support and moderation.
 
-The bot uses Discord to send messages and MongoDB to store records. Voting providers verify votes. When translation is used, message text is sent to Google Translate. Do not put sensitive personal information in advertisements or feedback.
+The bot uses Discord to send messages and MongoDB to store records. Voting providers verify votes. Welcome screens use built-in translations. Other responses may use Google Translate, in which case their message text is sent to that service. Do not put sensitive personal information in advertisements or feedback.
 
 ## Retention
 
@@ -34,9 +34,11 @@ Use `/privacy deletemydata` in Discord and confirm with **Delete My Data**. It r
 - Your tracked bot profile, command record, preferences, and rules acceptance.
 - Your saved automatic advertising, personal reminders, and Premium banner settings you configured.
 - Your voting records, weekly vote scores, personal advertising statistics, and delivery reports.
-- Your saved announcement-read records.
+- Your saved announcement-read records and incoming-ad preferences you configured.
+- Your historical payment-ticket records, stored Premium logs, and expired access records. Your contributions to other historical ticket transcripts are anonymized and their content is cleared.
+- Personal identifiers in saved server-removal feedback and installation records. Stored purchase records are anonymized while retaining entitlement-revocation protection.
 
-Server listings, published messages, billing, support, and moderation records stay. Stored advertisement receipts keep the server and message details needed for cleanup, but your advertiser ID and username are replaced with a deleted-user label. Deletion does not cancel a Discord subscription. Manage your subscription through Discord.
+Shared server listings, already published Discord messages and logs, active Premium access, and moderation restrictions remain. Historical payment-ticket transcript pages are no longer served. Discord retains its own billing records. Stored advertisement receipts keep the server and message details needed for cleanup, but your advertiser ID and username are replaced with a deleted-user label. Deletion does not cancel a Discord subscription. Manage your subscription through Discord.
 
 After deletion, setup, voting, and advertising require rules acceptance again. If you use the bot afterward, new activity can create new records. Future verified votes can create new vote records too. Deletion does not bypass server cooldowns or moderation restrictions.
 

@@ -1,6 +1,6 @@
 # Auto Partner Bot Rules
 
-Last updated: October 6, 2026
+Last updated: November 11, 2026
 
 Please accept these rules in Discord before using setup, voting, or advertising. They apply to manual ads, voting perks, and Premium advertising.
 
@@ -28,9 +28,15 @@ The bot can configure permissions for the selected ad channel, including enablin
 
 If a configured ad channel stays hidden, the bot can restore its visibility. Choose a channel you are comfortable making visible to your members.
 
-## Respect delivery limits
+## Understand ad delivery and content preferences
 
-Ads go to eligible servers in the same size group. Each recipient server accepts up to 12 partner ads per UTC day. Premium and voting perks follow the same recipient limit. Exposure and joins are not guaranteed.
+Servers need at least 5 members to advertise. Eligible servers can exchange ads across member counts; there are no default member-count advertising pools or universal 12-ad daily receiving limit.
+
+Premium users may configure receiving limits, source-server size preferences, and receiving hours. Delivery also depends on content preferences, channel availability, and moderation restrictions. Exposure and joins are not guaranteed.
+
+**Allow NSFW Ads** defaults to On for all servers when no preference has been saved. Existing saved choices are preserved, including Off. While it is off, your server will not receive ads from NSFW partner servers and its own ad will not be sent to NSFW partner servers. Both sides must allow the relevant exchange. You can change this option in `/edit setup`. This setting is separate from your server's SFW/NSFW classification, which must remain accurate.
+
+The support partnership channel is a separate copy destination and accepts at most one copy per source server every 24 hours.
 
 ## Your data and acceptance
 
@@ -38,7 +44,7 @@ Read our [Privacy Notice](PRIVACY_POLICY.md) for the records the bot stores and 
 
 Use `/privacy deletemydata` to remove your personal bot records. Deletion also removes your rules acceptance, so you will need to accept again before using setup, voting, or advertising. Existing users must accept the current rules too.
 
-After accepting, run the command you wanted to use again. You can read the rules at any time with `/privacy rules`.
+After acceptance, the requested command resumes if it is still available. If the request has expired, run it again. You can read these rules at any time on this public page, linked from the bot's rules prompt and information repository.
 
 ## Need help?
 
