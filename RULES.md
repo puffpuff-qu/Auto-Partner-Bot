@@ -34,7 +34,7 @@ Servers need at least 5 members to advertise. Eligible servers can exchange ads 
 
 Premium users may configure receiving limits, source-server size preferences, and receiving hours. Delivery also depends on content preferences, channel availability, and moderation restrictions. Exposure and joins are not guaranteed.
 
-**Allow NSFW Ads** defaults to On for all servers when no preference has been saved. Existing saved choices are preserved, including Off. While it is off, your server will not receive ads from NSFW partner servers and its own ad will not be sent to NSFW partner servers. Both sides must allow the relevant exchange. You can change this option in `/edit setup`. This setting is separate from your server's SFW/NSFW classification, which must remain accurate.
+**Allow NSFW Ads** defaults to On for all servers when no preference has been saved. Existing saved choices are preserved, including Off. While it is off, your server will not receive ads from NSFW partner servers and its own ad will not be sent to NSFW partner servers. Both sides must allow the relevant exchange. You can change this option in `/setup`. This setting is separate from your server's SFW/NSFW classification, which must remain accurate.
 
 The support partnership channel is a separate copy destination and accepts at most one copy per source server every 24 hours.
 

@@ -39,7 +39,7 @@ The support partnership channel separately accepts one copy per source server ev
 
 ### Choose whether to exchange ads with NSFW servers
 
-Set your server's content type honestly during setup. **Allow NSFW Ads** is a separate option in `/setup` and `/edit setup`, and receiving ads from NSFW servers defaults to **On for all servers** when no preference has been saved. An explicitly saved choice, including Off, is always preserved.
+Set your server's content type honestly during setup. **Allow NSFW Ads** is a separate option in `/setup`, and receiving ads from NSFW servers defaults to **On for all servers** when no preference has been saved. An explicitly saved choice, including Off, is always preserved.
 
 When it is off, your server does not receive NSFW server ads and its own ad is not sent to NSFW partner servers. Turning it on permits those exchanges when the other server's preferences also allow them. The preference applies to both manual and automatic partner advertising. The support partnership channel is handled separately as described above.
 
@@ -88,8 +88,7 @@ Before setup, voting, or advertising, read and accept the [Bot Rules](RULES.md) 
 
 | Command | Use it to |
 | :--- | :--- |
-| `/setup` | Create your listing and choose channels |
-| `/edit setup` | Review, update, or remove your setup |
+| `/setup` | Create, review, update, or remove your listing |
 | `/advertise` | Post your server's ad when its cooldown ends |
 | `/auto advertise` | Choose and manage servers using your Auto Ad slots |
 | `/vote` | Open voting links and check your vote status |
