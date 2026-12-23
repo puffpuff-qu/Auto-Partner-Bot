@@ -1,6 +1,6 @@
 # Auto Partner Bot Privacy Notice
 
-Last updated: November 11, 2026
+Last updated: December 24, 2026
 
 This notice explains the information Auto Partner Bot uses to run its advertising, voting, and Premium features.
 
@@ -12,6 +12,7 @@ This notice explains the information Auto Partner Bot uses to run its advertisin
 - **Voting records:** verified votes, vote-perk expiry, and weekly contest scores. Listing sites send the information needed to identify and verify a vote.
 - **Giveaway records:** voluntary entries, delivery receipts that prevent repeated invitations, winner decisions, and awarded Premium time. Entry lists are removed after a giveaway finishes.
 - **Premium records:** subscription and entitlement status, purchase identifiers, access periods, and staff grants. Discord handles Store checkout.
+- **Spotlight records:** purchase identifiers, buyer account ID, selected server, advertisement draft, and delivery status and results.
 - **Support and moderation records:** support requests, removal feedback, server activity, restrictions, and staff logs.
 
 ## How the information is used
@@ -38,13 +39,11 @@ Use `/privacy deletemydata` in Discord and confirm with **Delete My Data**. It r
 - Your open giveaway entries and giveaway invitation history. Completed winner records and expired rewards are anonymized; an opaque duplicate-award key is retained to prevent a prize being claimed again. A draw already in progress may retain its snapshot until it finishes; active Premium reward records remain until expiry.
 - Your saved announcement-read records and incoming-ad preferences you configured.
 - Your historical payment-ticket records, stored Premium logs, and expired access records. Your contributions to other historical ticket transcripts are anonymized and their content is cleared.
-- Personal identifiers in saved server-removal feedback and installation records. Stored purchase records are anonymized while retaining entitlement-revocation protection.
+- Personal identifiers in saved server-removal feedback and installation records. Stored Premium subscription purchase records are anonymized while retaining entitlement-revocation protection.
 
-Shared server listings, already published Discord messages and logs, active Premium access, and moderation restrictions remain. Historical payment-ticket transcript pages are no longer served. Discord retains its own billing records. Stored advertisement receipts keep the server and message details needed for cleanup, but your advertiser ID and username are replaced with a deleted-user label. Deletion does not cancel a Discord subscription. Manage your subscription through Discord.
+Shared server listings, already published Discord messages and logs, Spotlight purchase and delivery records, active Premium access, and moderation restrictions remain. Discord retains its own billing records. Stored advertisement receipts keep the server and message details needed for cleanup, but your advertiser ID and username are replaced with a deleted-user label. Deletion does not cancel a Discord subscription. Manage your subscription through Discord.
 
 After deletion, setup, voting, and advertising require rules acceptance again. If you use the bot afterward, new activity can create new records. Future verified votes can create new vote records too. Deletion does not bypass server cooldowns or moderation restrictions.
-
-There is no `/privacy requestmydata` command.
 
 ## Contact
 

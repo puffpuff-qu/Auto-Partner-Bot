@@ -1,8 +1,8 @@
 # Auto Partner Bot Rules
 
-Last updated: November 11, 2026
+Last updated: December 24, 2026
 
-Please accept these rules in Discord before using setup, voting, or advertising. They apply to manual ads, voting perks, and Premium advertising.
+Please accept these rules in Discord before using setup, voting, or advertising. They apply to manual ads, voting perks, Premium advertising, and Spotlight advertisements.
 
 ## Keep the ad channel open
 
@@ -30,17 +30,15 @@ If a configured ad channel stays hidden, the bot can restore its visibility. Cho
 
 ## Understand ad delivery and content preferences
 
-Servers need at least 5 members to advertise. Eligible servers can exchange ads across member counts; there are no default member-count advertising pools or universal 12-ad daily receiving limit.
+Servers need at least 5 members to advertise. Delivery depends on eligible partner channels, availability, content preferences, and moderation restrictions. Exposure and joins are not guaranteed.
 
-Premium users may configure receiving limits, source-server size preferences, and receiving hours. Delivery also depends on content preferences, channel availability, and moderation restrictions. Exposure and joins are not guaranteed.
+Premium users may configure receiving limits and receiving hours for eligible assigned servers.
 
-**Allow NSFW Ads** defaults to On for all servers when no preference has been saved. Existing saved choices are preserved, including Off. While it is off, your server will not receive ads from NSFW partner servers and its own ad will not be sent to NSFW partner servers. Both sides must allow the relevant exchange. You can change this option in `/setup`. This setting is separate from your server's SFW/NSFW classification, which must remain accurate.
-
-The support partnership channel is a separate copy destination and accepts at most one copy per source server every 24 hours.
+**Exchange NSFW Ads** controls exchanges with age-restricted partner servers. It defaults to On when no preference has been saved, and your chosen preference is preserved. Turning it off prevents your server from receiving ads from NSFW partners or sending its ads to NSFW partners. Exchanges respect the relevant preferences of both communities. You can update this option in `/setup` while keeping your server's SFW/NSFW classification accurate.
 
 ## Your data and acceptance
 
-Read our [Privacy Notice](PRIVACY_POLICY.md) for the records the bot stores and how deletion works. There is no data-export command.
+Read our [Privacy Notice](PRIVACY_POLICY.md) for the records the bot stores and how deletion works.
 
 Use `/privacy deletemydata` to remove your personal bot records. Deletion also removes your rules acceptance, so you will need to accept again before using setup, voting, or advertising. Existing users must accept the current rules too.
 
@@ -50,4 +48,4 @@ After acceptance, the requested command resumes if it is still available. If the
 
 If you have a question about these rules or a restriction, contact the team in the [Support Server](https://discord.gg/dmnw66HHmK).
 
-**Warning:** Removing the bot automatically deletes your server's ads from the last 24 hours in other servers.
+**Warning:** Removing the bot triggers cleanup of your server's ads posted in other servers during the last 24 hours, where the bot can access and remove them.
